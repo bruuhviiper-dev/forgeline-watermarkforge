@@ -31,8 +31,8 @@ dependencies:
   # Billing
   in_app_purchase: ^3.2.0
 
-  # File picking
-  file_picker: ^8.1.6
+  # Image picking
+  image_picker: ^1.1.2
 
   # Image processing
   image: ^4.3.0
