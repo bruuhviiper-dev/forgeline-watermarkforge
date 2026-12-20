@@ -26,7 +26,7 @@ class _WatermarkForgeAppState extends State<WatermarkForgeApp> {
   void initState() {
     super.initState();
     _purchaseService = PurchaseService();
-    _purchaseService.init(widget.appState);
+    _purchaseService.init();
   }
 
   @override
