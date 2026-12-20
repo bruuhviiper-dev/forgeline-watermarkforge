@@ -1,8 +1,8 @@
 name: watermarkforge
-description: "WatermarkForge — Add watermarks to images & PDFs"
+description: "WatermarkForge â€” Add watermarks to images & PDFs"
 publish_to: 'none'
 
-version: 1.0.0+1
+version: 1.0.1+2
 
 environment:
   sdk: ^3.12.1
@@ -37,7 +37,7 @@ dependencies:
   # Image processing
   image: ^4.3.0
 
-  # PDF creation (watermarked image → PDF)
+  # PDF creation (watermarked image â†’ PDF)
   pdf: ^3.11.0
 
   # Device / permissions
