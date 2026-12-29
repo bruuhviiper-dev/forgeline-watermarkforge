@@ -107,6 +107,26 @@ class _PaywallScreenState extends State<PaywallScreen> {
               ),
             ],
             const SizedBox(height: 24),
+            if (!_pickLifetime && annualPlan != null)
+              Container(
+                width: double.infinity,
+                padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                margin: const EdgeInsets.only(bottom: 12),
+                decoration: BoxDecoration(
+                  color: theme.colorScheme.primaryContainer,
+                  borderRadius: BorderRadius.circular(10),
+                  border: Border.all(
+                      color: theme.colorScheme.primary.withValues(alpha: 0.4)),
+                ),
+                child: Text(
+                  '7-day free trial, then ${annualPlan.price}/year. Cancel anytime in Google Play before the trial ends.',
+                  style: TextStyle(
+                      fontSize: 12,
+                      fontWeight: FontWeight.w500,
+                      color: theme.colorScheme.onPrimaryContainer),
+                  textAlign: TextAlign.center,
+                ),
+              ),
             SizedBox(
               width: double.infinity,
               child: FilledButton(
